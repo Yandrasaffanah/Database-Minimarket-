@@ -1,0 +1,6 @@
+com\mycompany\transaksi\PenjualanMember.class
+com\mycompany\transaksi\Barang.class
+com\mycompany\transaksi\KoneksiDB.class
+com\mycompany\transaksi\Transaksi.class
+com\mycompany\transaksi\Main.class
+com\mycompany\transaksi\PenjualanReguler.class
